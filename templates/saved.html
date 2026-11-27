@@ -1,0 +1,6 @@
+﻿{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Saved results</h2>
+{% for e in entries %}<p><b>{{ e.saved_at|pretty_time }}</b><br>Symptoms: {{ e.symptoms|join(", ") }}<br>
+{% for p in e.predictions %}{{ p.condition }} ({{ p.confidence }}%){% if not loop.last %}, {% endif %}{% endfor %}</p><hr>
+{% else %}<p class="muted">Nothing saved yet.</p>{% endfor %}
+<a class="btn" href="/">Back</a></div>{% endblock %}

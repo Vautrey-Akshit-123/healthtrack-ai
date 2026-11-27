@@ -1,0 +1,18 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HealthTrack AI</title>
+<style>
+:root{--bg:#f6f8fb;--fg:#1c2733;--card:#fff;--accent:#0b7a75;--err:#b3261e;--bar:#d9e8e7}
+@media(prefers-color-scheme:dark){:root{--bg:#10171e;--fg:#e6edf3;--card:#18222c;--accent:#4fd1c5;--err:#ff8a80;--bar:#27404a}}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--fg);margin:0}
+main{max-width:640px;margin:2rem auto;padding:0 1rem}
+.card{background:var(--card);border-radius:12px;padding:1.5rem;box-shadow:0 1px 4px #0002;margin-bottom:1rem}
+textarea{width:100%;box-sizing:border-box;padding:.7rem;border-radius:8px;border:1px solid #8888;font:inherit;background:var(--card);color:var(--fg)}
+button,.btn{background:var(--accent);color:#fff;border:0;padding:.6rem 1.2rem;border-radius:8px;font:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.err{color:var(--err);font-weight:600}.muted{opacity:.75;font-size:.9rem}
+.bar{background:var(--bar);border-radius:6px;height:10px}.bar>div{background:var(--accent);height:100%;border-radius:6px}
+</style></head><body><main>
+<h1><a href="/" style="color:inherit;text-decoration:none">HealthTrack AI</a></h1>
+{% block body %}{% endblock %}
+<p class="muted">Educational demo trained on mock data. Not medical advice. Please consult a healthcare provider.</p>
+</main></body></html>

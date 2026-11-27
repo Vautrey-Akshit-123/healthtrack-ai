@@ -1,0 +1,7 @@
+﻿{% extends "base.html" %}{% block body %}
+<div class="card"><form method="post" action="/predict" novalidate>
+<label for="symptoms"><b>Enter your symptoms</b> (comma-separated)</label>
+<textarea id="symptoms" name="symptoms" rows="3" maxlength="500" placeholder="e.g. fever, cough, fatigue" aria-describedby="err">{{ symptoms }}</textarea>
+{% if error %}<p id="err" class="err" role="alert">{{ error }}</p>{% endif %}
+<p><button type="submit">Check conditions</button> <a href="/saved" class="muted">Saved results</a></p>
+</form></div>{% endblock %}

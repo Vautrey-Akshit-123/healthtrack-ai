@@ -1,0 +1,11 @@
+﻿{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Potential conditions</h2>
+<p class="muted">Based on: {{ symptoms }}</p>
+{% if unknown %}<p class="muted">Not recognised (ignored): {{ unknown|join(", ") }}</p>{% endif %}
+{% for p in predictions %}
+<p><b>{{ p.condition }}</b> - {{ p.confidence }}%</p>
+<div class="bar" role="progressbar" aria-valuenow="{{ p.confidence }}" aria-valuemin="0" aria-valuemax="100"><div style="width:{{ p.confidence }}%"></div></div>
+{% endfor %}
+<form method="post" action="/save" style="margin-top:1.2rem">
+<input type="hidden" name="symptoms" value="{{ symptoms }}">
+<button type="submit">Save results</button> <a class="muted" href="/">New check</a></form></div>{% endblock %}
