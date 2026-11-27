@@ -1,0 +1,61 @@
+﻿condition,symptoms
+Common Cold,runny nose;sneezing;sore throat;cough;mild fever
+Common Cold,runny nose;congestion;sneezing;fatigue
+Common Cold,sore throat;cough;congestion;headache
+Common Cold,sneezing;runny nose;cough
+Common Cold,congestion;sore throat;runny nose
+Common Cold,cough;sneezing;mild fever;congestion
+Influenza,fever;body aches;fatigue;cough;chills
+Influenza,high fever;chills;headache;body aches;sore throat
+Influenza,fever;fatigue;cough;muscle pain
+Influenza,chills;body aches;headache;fever
+Influenza,high fever;muscle pain;fatigue;dry cough
+Influenza,fever;chills;sore throat;fatigue
+COVID-19,fever;dry cough;loss of smell;fatigue;shortness of breath
+COVID-19,loss of taste;loss of smell;cough;fever
+COVID-19,fatigue;headache;sore throat;loss of smell
+COVID-19,dry cough;shortness of breath;fever;body aches
+COVID-19,loss of taste;fatigue;dry cough
+COVID-19,fever;loss of smell;headache;body aches
+Migraine,headache;nausea;sensitivity to light;blurred vision
+Migraine,severe headache;sensitivity to light;nausea;dizziness
+Migraine,headache;sensitivity to sound;nausea
+Migraine,throbbing headache;vomiting;sensitivity to light
+Migraine,severe headache;blurred vision;sensitivity to sound
+Migraine,headache;dizziness;nausea;vomiting
+Allergic Rhinitis,sneezing;itchy eyes;runny nose;congestion
+Allergic Rhinitis,itchy eyes;sneezing;watery eyes
+Allergic Rhinitis,runny nose;itchy throat;sneezing;itchy eyes
+Allergic Rhinitis,congestion;watery eyes;sneezing
+Allergic Rhinitis,itchy throat;watery eyes;runny nose
+Allergic Rhinitis,sneezing;congestion;itchy eyes;cough
+Gastroenteritis,nausea;vomiting;diarrhea;stomach pain
+Gastroenteritis,diarrhea;stomach pain;fever;vomiting
+Gastroenteritis,nausea;diarrhea;fatigue;loss of appetite
+Gastroenteritis,vomiting;stomach pain;dehydration
+Gastroenteritis,diarrhea;nausea;dehydration;fatigue
+Gastroenteritis,stomach pain;loss of appetite;mild fever;diarrhea
+Dengue,high fever;severe headache;joint pain;rash;pain behind eyes
+Dengue,fever;joint pain;muscle pain;rash;nausea
+Dengue,high fever;pain behind eyes;fatigue;rash
+Dengue,fever;severe headache;vomiting;joint pain
+Dengue,high fever;muscle pain;joint pain;fatigue
+Dengue,rash;pain behind eyes;nausea;high fever
+Asthma,wheezing;shortness of breath;chest tightness;cough
+Asthma,wheezing;cough;chest tightness
+Asthma,shortness of breath;wheezing;night cough
+Asthma,chest tightness;shortness of breath;fatigue
+Asthma,night cough;wheezing;chest tightness
+Asthma,shortness of breath;cough;wheezing;fatigue
+Urinary Tract Infection,burning urination;frequent urination;pelvic pain;cloudy urine
+Urinary Tract Infection,frequent urination;burning urination;mild fever
+Urinary Tract Infection,pelvic pain;cloudy urine;burning urination
+Urinary Tract Infection,frequent urination;lower back pain;cloudy urine
+Urinary Tract Infection,burning urination;lower back pain;fatigue
+Urinary Tract Infection,cloudy urine;pelvic pain;frequent urination;mild fever
+Strep Throat,sore throat;fever;swollen glands;painful swallowing
+Strep Throat,painful swallowing;sore throat;headache;swollen glands
+Strep Throat,sore throat;high fever;painful swallowing
+Strep Throat,swollen glands;fever;sore throat;fatigue
+Strep Throat,painful swallowing;fever;headache;nausea
+Strep Throat,sore throat;swollen glands;rash;fever
